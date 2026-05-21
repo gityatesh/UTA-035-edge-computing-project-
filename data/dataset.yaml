@@ -1,7 +1,0 @@
-path: E:\AIML 4th sem\EDP(jetson nano)\Industrial_Defect_Detector\data
-train: train/images
-val: val/images
-test: test/images
-
-nc: 2
-names: ['Normal', 'Defect']
